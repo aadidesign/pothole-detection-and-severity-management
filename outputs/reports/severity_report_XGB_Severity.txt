@@ -1,0 +1,10 @@
+                          precision    recall  f1-score   support
+
+         No Issue (Safe)       0.95      0.95      0.95        20
+            Low Severity       0.90      0.90      0.90        20
+         Medium Severity       0.97      0.97      0.97        40
+High Severity (Critical)       0.95      0.95      0.95        20
+
+                accuracy                           0.95       100
+               macro avg       0.94      0.94      0.94       100
+            weighted avg       0.95      0.95      0.95       100

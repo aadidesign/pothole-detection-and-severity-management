@@ -1,0 +1,6 @@
+Model,accuracy_mean,accuracy_std,f1_weighted_mean,f1_weighted_std,f1_macro_mean,f1_macro_std,precision_weighted_mean,precision_weighted_std,recall_weighted_mean,recall_weighted_std
+RandomForest,0.87,0.0367,0.8689,0.0371,0.8689,0.0371,0.8812,0.0357,0.87,0.0367
+XGBoost,0.875,0.0447,0.8727,0.0462,0.8727,0.0462,0.8841,0.04,0.875,0.0447
+SVM,0.8925,0.0537,0.8926,0.0534,0.8926,0.0534,0.8992,0.053,0.8925,0.0537
+KNN,0.8575,0.0671,0.8555,0.0679,0.8555,0.0679,0.866,0.0663,0.8575,0.0671
+MLP,0.855,0.066,0.8481,0.0713,0.8481,0.0713,0.8682,0.0592,0.855,0.066

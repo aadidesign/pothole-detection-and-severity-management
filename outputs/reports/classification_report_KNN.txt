@@ -1,0 +1,11 @@
+               precision    recall  f1-score   support
+
+ Asphalt Bump       0.91      1.00      0.95        20
+   Metal Bump       0.95      0.90      0.92        20
+      Pothole       0.89      0.85      0.87        20
+ Regular Road       0.95      0.95      0.95        20
+Worn-Out Road       0.90      0.90      0.90        20
+
+     accuracy                           0.92       100
+    macro avg       0.92      0.92      0.92       100
+ weighted avg       0.92      0.92      0.92       100
